@@ -1,0 +1,4 @@
+# Extracted OS images and temporary device readbacks
+*.img
+*.partial
+*.readback
